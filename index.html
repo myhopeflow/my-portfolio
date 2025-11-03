@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tesfa — Portfolio</title>
+  <meta name="description" content="Personal portfolio — Your Name, Full-stack developer" />
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <nav class="nav container">
+      <!-- Logo: image + text. Place your logo at assets/tesfa-logo.png -->
+      <a class="logo" href="#">
+        <img src="/my-portfolio/assests/tesfa-logo.png" alt="Tesfa logo" class="logo-img" />
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero container" data-animate>
+      <div class="hero-inner">
+        <h1>Hi, I’m <span class="accent">Tesfa</span></h1>
+        <p class="lead">Full‑Stack Developer — building clean, accessible web experiences.</p>
+        <p class="tagline">I focus on modern, responsive interfaces and thoughtful UX.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container" data-animate>
+      <h2>About Me</h2>
+      <p class="about-text">I’m a versatile developer who enjoys turning ideas into polished products. I love working across the stack, from designing intuitive UIs to building reliable backends. When I’m not coding I enjoy photography and hiking.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container" data-animate>
+      <h2>Skills</h2>
+      <ul class="skills-grid">
+        <li class="skill-item">💻 HTML5</li>
+        <li class="skill-item">🎨 CSS / Responsive Design</li>
+        <li class="skill-item">⚛️ JavaScript (ES6+)</li>
+        <li class="skill-item">🧩 REST APIs</li>
+        <li class="skill-item">🧪 Testing</li>
+        <li class="skill-item">☁️ Deployment</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container" data-animate>
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-image" aria-hidden>
+            <!-- Inline SVG placeholder image -->
+            <svg width="100%" height="140" viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+              <rect width="400" height="140" fill="#f3f4f6" />
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="20">Project Image</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Project One</h3>
+            <p>A small web app that demonstrates a polished UI and simple state management.</p>
+            <div class="project-actions">
+              <a class="btn small" href="#">Live</a>
+              <a class="btn small ghost" href="#">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-image" aria-hidden>
+            <svg width="100%" height="140" viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+              <rect width="400" height="140" fill="#f3f4f6" />
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="20">Project Image</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Project Two</h3>
+            <p>A responsive site with accessible components and strong performance optimizations.</p>
+            <div class="project-actions">
+              <a class="btn small" href="#">Live</a>
+              <a class="btn small ghost" href="#">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-image" aria-hidden>
+            <svg width="100%" height="140" viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+              <rect width="400" height="140" fill="#f3f4f6" />
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="20">Project Image</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Project Three</h3>
+            <p>A utility or library that simplifies a common developer workflow with clear documentation.</p>
+            <div class="project-actions">
+              <a class="btn small" href="#">Live</a>
+              <a class="btn small ghost" href="#">Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container" data-animate>
+      <h2>Contact</h2>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your name" />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com" />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required placeholder="Say hi or describe a project..."></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit">Send Message</button>
+          <span id="form-status" class="form-status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name — Built with HTML, CSS &amp; JS</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
